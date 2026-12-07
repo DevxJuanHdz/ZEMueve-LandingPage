@@ -86,11 +86,11 @@ function Contact() {
           <div className="mt-12 flex flex-col gap-6 border-t border-[#003A7D]/15 pt-7 text-sm text-[#484949]">
             <p className="flex items-center gap-4">
               <Mail className="text-[#0087FF]" />
-              <span>direccion@zemueve.com.mx</span>
+              <span>g.ventas@salzillo.com.mx</span>
             </p>
             <p className="flex items-center gap-4">
               <Phone className="text-[#0087FF]" />
-              <span>477 239 8706</span>
+              <span>477 764 1540</span>
             </p>
             <p className="flex items-center gap-4">
               <MapPin className="text-[#0087FF]" />

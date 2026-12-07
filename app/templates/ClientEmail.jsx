@@ -27,8 +27,8 @@ export function ClientEmail({ name, reason, message }) {
           <div style={{ marginTop: "28px", padding: "20px", backgroundColor: "#f0f7ff", borderRadius: "6px" }}>
             <p style={{ margin: 0, fontSize: "13px", color: "#003A7D", fontWeight: "bold" }}>¿Necesitas contactarnos antes?</p>
             <p style={{ margin: "8px 0 0", fontSize: "13px", color: "#484949", lineHeight: "1.6" }}>
-              📧 direccion@zemueve.com.mx<br />
-              📞 477 239 8706<br />
+              📧 g.ventas@salzillo.com.mx<br />
+              📞 477 764 1540<br />
               📍 León, Guanajuato, México
             </p>
           </div>

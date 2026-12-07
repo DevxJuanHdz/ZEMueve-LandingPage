@@ -34,7 +34,7 @@ export default function AvisoDePrivacidad() {
 
         <p className="font-semibold">¿Cómo puedo anular mi consentimiento?</p>
         <p>
-          Si luego de haber aceptado cambias de opinión, puedes anular tu consentimiento para que te contactemos, por la recolección, uso o divulgación de tu información, en cualquier momento, contactándonos a <a href="mailto:direccion@zemueve.com.mx" className="text-blue-600 underline">direccion@zemueve.com.mx</a> o escribiéndonos a: ZEMUEVE ubicados en Blvd. Jose María Morelos 3546-B, Col. San Miguel de Rentería, León, Gto. México C.P. 37278, o comunicándote a los teléfonos: +52 477 764 1540  +52 477 239 8706.
+          Si luego de haber aceptado cambias de opinión, puedes anular tu consentimiento para que te contactemos, por la recolección, uso o divulgación de tu información, en cualquier momento, contactándonos a <a href="mailto:g.ventas@salzillo.com.mx" className="text-blue-600 underline">g.ventas@salzillo.com.mx</a> o escribiéndonos a: ZEMUEVE ubicados en Blvd. Jose María Morelos 3546-B, Col. San Miguel de Rentería, León, Gto. México C.P. 37278, o comunicándote a los teléfonos: +52 477 764 1540.
         </p>
 
         <h2 className="text-2xl font-semibold">3 – Divulgación</h2>
@@ -105,7 +105,7 @@ export default function AvisoDePrivacidad() {
         <h2 className="text-2xl font-semibold">Preguntas E Información De Contacto:</h2>
         <p>
           Si quieres: acceder, corregir, enmendar o borrar cualquier información personal que poseamos sobre ti, registrar una queja, o simplemente quieres más información contacta a nuestro Oficial de Cumplimiento de Privacidad{" "}
-          <a href="mailto:direccion@espinardo.com.mx" className="text-blue-600 underline">direccion@zemueve.com.mx</a> o escribiéndonos a: ZEMUEVE ubicados en la calle Blvd. Jose María Morelos 3546-B, Col. San Miguel de Rentería, León, Gto. México C.P. 37278, o comunicándote a los teléfonos: +52 477 764 1540  +52 477 239 8706.
+          <a href="mailto:g.ventas@salzillo.com.mx" className="text-blue-600 underline">g.ventas@salzillo.com.mx</a> o escribiéndonos a: ZEMUEVE ubicados en la calle Blvd. Jose María Morelos 3546-B, Col. San Miguel de Rentería, León, Gto. México C.P. 37278, o comunicándote a los teléfonos: +52 477 764 1540.
         </p>
       </div>
     </section>
